@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "version": "0.4.7",
+  "previousVersion": "0.4.6",
+  "versionCode": 14,
+  "releaseDate": "2026-12-14",
+  "channel": "production",
+  "runtimeVersion": "0.4.7",
+  "minimumSupportedVersion": "0.4.0",
+  "mandatory": false,
+  "recommended": true,
+  "otaCompatible": false,
+  "releaseUrl": "https://github.com/Abdellah-mouida/ihyaa-mobile-releases/releases/tag/v0.4.7",
+  "apkUrl": "https://github.com/Abdellah-mouida/ihyaa-mobile-releases/releases/download/v0.4.7/ihyaa-mobile-v0.4.7.apk",
+  "sha256Url": "https://github.com/Abdellah-mouida/ihyaa-mobile-releases/releases/download/v0.4.7/ihyaa-mobile-v0.4.7.apk.sha256",
+  "title": {
+    "en": "Ihyaa has been updated!",
+    "ar": "تم تحديث تطبيق إحياء!"
+  },
+  "summary": {
+    "en": "Updates now load reliably from Ihyaa Mobile's public release feed without requiring repository authentication, with stronger checksum hydration, cleaner OTA vs APK update tracking, and stricter release version checks.",
+    "ar": "أصبحت التحديثات تصل الآن من قناة النشر العامة الرسمية لتطبيق إحياء دون الحاجة إلى مصادقة، مع تعزيز التحقق من بصمة الملف وفصل أدق بين تحديثات OTA وتحديثات APK."
+  },
+  "releaseNotes": {
+    "en": {
+      "newFeatures": [
+        {
+          "title": "Public Unauthenticated Update Channel",
+          "description": "App update checks now fetch release metadata and signed Android APK installers directly from the dedicated public releases repository over HTTPS."
+        }
+      ],
+      "improvements": [
+        {
+          "title": "Smarter Metadata Caching & OTA Separation",
+          "description": "Added resilient local metadata caching with fresh update detection and ensured What's New notes match the exact OTA bundle or APK version you are running."
+        }
+      ],
+      "performanceAndSecurity": [
+        {
+          "title": "Automatic SHA-256 Hydration & Version Guardrails",
+          "description": "APK verification automatically resolves published .sha256 checksums before installation while the private source repository stays isolated."
+        }
+      ]
+    },
+    "ar": {
+      "newFeatures": [
+        {
+          "title": "قناة تحديثات عامة بدون مصادقة",
+          "description": "يتحقق التطبيق الآن من الإصدارات الجديدة ويحمّل ملفات APK الموقّعة مباشرة من مستودع الإصدارات العام الرسمي عبر HTTPS."
+        }
+      ],
+      "improvements": [
+        {
+          "title": "تخزين مؤقت أذكى وفصل أدق لتحديثات OTA",
+          "description": "تم تحسين التخزين المؤقت لبيانات الإصدار دون حجب التحديثات الجديدة، وضمان عرض ملخص ما الجديد المطابق لحزمة OTA أو إصدار APK المثبت فعلياً."
+        }
+      ],
+      "performanceAndSecurity": [
+        {
+          "title": "تحقق تلقائي من SHA-256 وحماية المستودع الخاص",
+          "description": "يتحقق النظام تلقائياً من بصمة SHA-256 المنشورة قبل تثبيت التحديث مع إبقاء مستودع الشيفرة البرمجية خاصاً ومحمياً."
+        }
+      ]
+    }
+  },
+  "apkSizeBytes": 115868584,
+  "sha256": "5f5603a98d8c5cca7999ec33536c186d9ecf65caca134846e69aaac0476c5dc1"
+}
